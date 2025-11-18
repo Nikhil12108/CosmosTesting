@@ -1,0 +1,12 @@
+# .gitignore
+
+# Ignore the Streamlit secrets folder
+.streamlit/
+
+# Ignore Python cache
+__pycache__/
+
+# Ignore virtual environments
+venv/
+.venv/
+.env/
